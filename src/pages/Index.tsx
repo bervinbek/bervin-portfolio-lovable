@@ -1,4 +1,5 @@
 import ProjectShowcase from "@/components/ProjectShowcase";
+import Navbar from "@/components/Navbar";
 
 // Import project images
 import chairMain from "@/assets/project-chair-main.jpg";
@@ -43,8 +44,9 @@ const projects = [
 const Index = () => {
   return (
     <main className="w-full">
+      <Navbar />
       {/* Hero Section */}
-      <header className="min-h-screen flex items-center justify-center px-8 py-24 border-b border-border">
+      <header className="min-h-screen flex items-center justify-center px-8 py-24 pt-32 border-b border-border">
         <div className="max-w-4xl text-center space-y-8 animate-fade-in">
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-light tracking-tighter">
             Industrial Design

@@ -15,18 +15,14 @@ const ProjectShowcase = ({
   description,
   mainImage,
   additionalImages,
-  index,
 }: ProjectShowcaseProps) => {
   const [isHovered, setIsHovered] = useState(false);
-  const isImageLeft = index % 2 === 0;
 
   return (
     <section className="min-h-screen grid lg:grid-cols-2 grid-cols-1">
       {/* Image Section */}
       <div
-        className={`relative overflow-hidden bg-muted ${
-          isImageLeft ? "lg:order-1" : "lg:order-2"
-        }`}
+        className="relative overflow-hidden bg-muted lg:order-1"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
@@ -61,9 +57,7 @@ const ProjectShowcase = ({
 
       {/* Text Section */}
       <div
-        className={`flex items-center justify-center px-8 md:px-16 lg:px-24 py-16 lg:py-24 ${
-          isImageLeft ? "lg:order-2" : "lg:order-1"
-        }`}
+        className="flex items-center justify-center px-8 md:px-16 lg:px-24 py-16 lg:py-24 lg:order-2"
       >
         <div className="max-w-xl space-y-6 animate-fade-in">
           <h2 className="text-secondary">{subtitle}</h2>
